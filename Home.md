@@ -1,5 +1,3 @@
-# NDCore Documentation - Usage Directory
-
 ## Welcome to the NDCore Documentation
 
 This directory contains comprehensive documentation for the NDCore library, a powerful toolkit for Minecraft plugin development on the Paper/Spigot platform. The documentation is organized to help you quickly find the information you need to leverage NDCore in your projects.
